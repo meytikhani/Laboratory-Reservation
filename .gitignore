@@ -1,21 +1,13 @@
-# Python generated files
 __pycache__/
 *.py[cod]
-
-# Virtual environments
 .venv/
 venv/
-
-# Environment and secrets
 .env
 .env.*
 !.env.example
-
-# IDE settings
 .idea/
 .vscode/
-
-# Test and coverage cache
 .pytest_cache/
 .coverage
 htmlcov/
+*.db
